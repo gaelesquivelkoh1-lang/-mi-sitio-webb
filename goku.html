@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goku - Perfil del Personaje</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Scrollbar azul -->
+  <style>
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #0b1f4d; }
+    ::-webkit-scrollbar-thumb { background: #407BFF; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: #2558cc; }
+  </style>
+</head>
+
+<body class="animated-bg">
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">NeoAnimeVerse</h1>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="#info" class="nav-link">Información</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="info" class="hero">
+      <h2>Goku</h2>
+      <p><strong>“Mientras exista un rival fuerte… ¡yo seguiré superándome!”</strong></p>
+
+      <img src="img/goku.jpg" alt="Goku" class="char-img" 
+      style="max-width: 350px; margin: 20px auto; display: block;">
+
+      <h3 style="margin-top: 25px; color: #9bc9ff;">Descripción</h3>
+      <p style="font-size: 18px; max-width: 800px; margin: auto;">
+        Goku es un Saiyajin criado en la Tierra, conocido por su determinación, su espíritu
+        de lucha y su corazón puro. Siempre busca hacerse más fuerte, no por ambición, sino por
+        el deseo de proteger a sus seres queridos y enfrentar adversarios dignos. Su energía,
+        alegría y voluntad infinita lo han convertido en uno de los guerreros más poderosos del
+        universo.
+      </p>
+
+      <h3 style="margin-top: 25px; color: #9bc9ff;">Habilidades destacadas</h3>
+      <ul style="max-width: 800px; margin: auto; font-size: 17px; line-height: 1.6;">
+        <li><strong>Kamehameha:</strong> Su icónica técnica de onda de energía concentrada.</li>
+        <li><strong>Ultra Instinto:</strong> Un estado donde su cuerpo reacciona solo, sin pensar.</li>
+        <li><strong>Transformaciones Saiyajin:</strong> Aumenta su poder alcanzando nuevas formas.</li>
+        <li><strong>Velocidad y fuerza sobrehumanas:</strong> Capaz de mover montañas y viajar rápido.</li>
+      </ul>
+
+      <a href="index.html" class="btn" style="margin-top: 30px;">← Volver</a>
+    </section>
+
+  </main>
+
+  <!-- Pétalos azules -->
+  <script>
+    const totalPetals = 25;
+
+    for (let i = 0; i < totalPetals; i++) {
+      const petal = document.createElement("div");
+      petal.classList.add("petal");
+
+      petal.style.left = Math.random() * 100 + "vw";
+
+      const size = Math.random() * 15 + 10;
+      petal.style.width = size + "px";
+      petal.style.height = size + "px";
+
+      petal.style.animationDuration = (Math.random() * 10 + 10) + "s";
+      petal.style.animationDelay = Math.random() * 10 + "s";
+
+      document.body.appendChild(petal);
+    }
+  </script>
+
+</body>
+</html>

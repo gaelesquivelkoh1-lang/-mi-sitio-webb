@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Anime</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="animated-bg">
+
+ <audio id="bgm" src="assets/musica/fondo.mp3.mp3" loop></audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵 Reproducir música</button>
+
+<script>
+  const bg = document.getElementById("bgm");
+
+  function toggleMusic() {
+    if (bg.paused) {
+      bg.volume = 0.3;
+      bg.play();
+    } else {
+      bg.pause();
+    }
+  }
+</script>
+
+  <!-- ==========================
+       HEADER
+  =========================== -->
+  <header class="site-header">
+    <div class="container">
+     <h1 class="logo">
+  <img src="img/logogoku.jpg" class="logo-img">
+  AnimeWorld
+</h1>
+<!-- Botón hamburguesa -->
+<button class="hamburger" onclick="toggleMenu()">
+  ☰
+  <script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('navMenu');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');   // Cambia hamburguesa → X
+    navMenu.classList.toggle('open');       // Abre y cierra menú (si quieres)
+  });
+</script>
+
+</button>
+
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#personajes" class="nav-link">Personajes</a></li>
+          <li><a href="#gallery" class="nav-link">Galería</a></li>
+          <li><a href="#" class="nav-link" onclick="abrirAcerca()">Acerca</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+  <input type="text" id="search" placeholder="Buscar...">
+  <button onclick="buscar()">🔍</button>
+</div>
+
+    </div>
+  </header>
+
+  <!-- ==========================
+       HERO / PORTADA
+  =========================== -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <h2>Bienvenido al Mundo del Anime</h2>
+      <p>Explora personajes, imágenes y mucho más.</p>
+      <button class="btn">Explorar</button>
+      <button class="btn btn-outline">Ver más</button>
+    </div>
+  </section>
+
+  <!-- ==========================
+       PERSONAJES
+  =========================== -->
+  <section id="personajes" class="cards container">
+    <h3>Personajes</h3>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <img src="img/goku.jpg" class="char-img">
+        <h4>Goku</h4>
+        <p>El Saiyajin más poderoso.</p>
+        <a href="goku.html"target="_blank">
+        <button class="btn">ver mas </button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="img/asta.jpg" class="char-img">
+        <h4>Asta</h4>
+        <p>El chico sin magia con un demonio increíble.</p>
+         <a href="asta.html"target="_blank">
+        <button class="btn">ver mas </button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="img/meliodas.jpg" class="char-img">
+        <h4>Meliodas</h4>
+        <p>El dragón de la ira.</p>
+        <a href="meleodas.html"target="_blank">
+        <button class="btn">ver mas </button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="img/98.jpg" class="char-img">
+        <h4>Tokita Ohma</h4>
+        <p>Un luchador nato, pura fuerza.</p>
+        <a href="Tokita Ohma.html"target="_blank">
+        <button class="btn">ver mas </button>
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <!-- ==========================
+     ÚLTIMAS PELÍCULAS
+=========================== -->
+<section id="peliculas" class="container">
+  <h3>Últimas Películas</h3>
+
+  <div class="peliculas-grid">
+
+    <div class="pelicula-card">
+      <img src="img/dragan balll daima.jpg" alt="Película 1">
+      <h4>Dragon Ball Daima</h4>
+      <p>La última película de Dragon Ball es Dragon Ball Super: Super Hero, que se centra en Gohan y Piccolo defendiendo el mundo de la nueva amenaza del resucitado Ejército de la Patrulla Roja..</p>
+      <button class="btn">Ver tráiler</button>
+    </div>
+
+    <div class="pelicula-card">
+      <img src="img/pelicula.webp" alt="Película 2">
+      <h4>Demon Slayer: Kimetsu no Yaiba</h4>
+      <p>El tema principal de Demon Slayer gira en torno a la perseverancia y la lucha entre el bien y el mal, impulsada por el deseo de venganza y el amor fraternal. Los personajes afrontan traumas terribles y siguen adelante canalizando su dolor en fuerza para luchar contra demonios sobrenaturalmente poderosos. .</p>
+      <button class="btn">Ver tráiler</button>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ==========================
+       GALERÍA
+  =========================== -->
+  <section id="gallery" class="container">
+    <h3>Galería</h3>
+
+    <div class="gallery-grid">
+
+      <figure class="thumb" onclick="openLightbox('img/goku.jpg')">
+        <img src="img/goku.jpg">
+        <figcaption>Dragon Ball Z</figcaption>
+      </figure>
+
+      <figure class="thumb" onclick="openLightbox('img/asta.jpg')">
+        <img src="img/asta.jpg">
+        <figcaption> Black Clover</figcaption>
+      </figure>
+
+      <figure class="thumb" onclick="openLightbox('img/meliodas.jpg')">
+        <img src="img/meliodas.jpg">
+        <figcaption>Los 7 pecados capitales </figcaption>
+      </figure>
+
+      <figure class="thumb" onclick="openLightbox('img/23.jpg')">
+        <img src="img/23.jpg">
+        <figcaption>Kengan Ashura</figcaption>
+      </figure>
+
+    </div>
+  </section>
+  <section id="proximamente" class="container">
+  <h3>Próximamente</h3>
+
+  <div class="proxi-grid">
+    <figure class="proxi-item">
+      <img src="img/kaiju.jfif" alt="Próximamente 1">
+      <figcaption>Kaiju No. 8</figcaption>
+    </figure>
+
+    <figure class="proxi-item">
+      <img src="img/Solo_Leveling_2.jpg" alt="Próximamente 2">
+      <figcaption>Solo Leveling (T2)</figcaption>
+    </figure>
+
+    <figure class="proxi-item">
+      <img src="img/doctor.jfif" alt="Dr. Stone ">
+      <figcaption>Dr. Stone</figcaption>
+    </figure>
+  </div>
+</section>
+
+
+  <!-- ==========================
+       SIDEBAR - ANIMES EN EMISIÓN
+  =========================== -->
+  <div class="sidebar">
+    <div class="sidebar-title">
+      ANIMES EN EMISIÓN 
+      <span class="arrow">▶</span>
+    </div>
+
+    <ul class="anime-list">
+      <li><span class="dot"></span> One Piece <span class="tag">ANIME</span></li>
+      <li><span class="dot"></span> Detective Conan <span class="tag">ANIME</span></li>
+      <li><span class="dot"></span> Solo Leveling <span class="tag">ANIME</span></li>
+      <li><span class="dot"></span> Mashle <span class="tag">ANIME</span></li>
+      <li><span class="dot"></span> Kaiju Nº 8 <span class="tag">ANIME</span></li>
+    </ul>
+  </div>
+
+  <!-- ==========================
+       LIGHTBOX
+  =========================== -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+  </div>
+
+  <!-- ==========================
+       FORMULARIO
+  =========================== -->
+  <section class="container" id="contacto">
+    <h3>Contacto</h3>
+
+    <form>
+      <input type="text" placeholder="Nombre">
+      <input type="email" placeholder="Correo electrónico">
+      <textarea rows="4" placeholder="Mensaje"></textarea>
+
+      <div class="form-actions">
+        <button class="btn">Enviar</button>
+        <button class="btn btn-outline" type="reset">Borrar</button>
+      </div>
+    </form>
+  </section>
+<div class="social-icons">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="img/Instagram_icon.png" alt="Instagram">
+  </a>
+
+  <a href="https://www.youtube.com" target="_blank">
+    <img src="img/yotu.png" alt="YouTube">
+  </a>
+
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="img/facebot.avif" alt="Facebook">
+  </a>
+
+  <a href="https://www.twitter.com" target="_blank">
+    <img src="img/x.png" alt="X">
+  </a>
+</div>
+
+<footer class="site-footer">
+
+  <div class="footer-contact">
+    <img src="img/correo98.png" class="mail-logo">
+    <span class="correo">animeworld@gmail.com</span>
+  </div>
+
+
+  <!-- ==========================
+       FOOTER
+  =========================== -->
+  <footer class="site-footer">
+    <p>© 2025 Proyecto Anime — Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ==========================
+       SCRIPTS
+  =========================== -->
+
+  <script>
+    // LIGHTBOX
+    function openLightbox(img) {
+      document.getElementById("lightbox-img").src = img;
+      document.getElementById("lightbox").classList.add("show");
+    }
+    document.getElementById("lightbox").onclick = () => {
+      document.getElementById("lightbox").classList.remove("show");
+    };
+
+    // ACERCA (VENTANA EMERGENTE)
+    function abrirAcerca() {
+      alert(
+        " ACERCA DEL PROYECTO\n\n" +
+        " Maestro: [I.S.C EMMANUEL DE ATOCHA PEREZ OJEDA]\n" +
+        " Alumno: [ESQUIVL KOH ANGEK GAEL]\n" +
+        " Universidad: [UNIVERSIDAD TECNOLOGICA DEL CENTRO ]\n" +
+        "Carrera: [DESARROLLO DE SOFTWARE E INNOVACIÓN DIGITAL]\n" +
+        "Materia: [DESARROLLO WEB]"
+      );
+    }
+
+    // PÉTALOS ANIMADOS
+    function crearPetalo() {
+      const petal = document.createElement("div");
+      petal.classList.add("petal");
+
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.width = petal.style.height = Math.random() * 8 + 4 + "px";
+      petal.style.animationDuration = Math.random() * 3 + 4 + "s";
+
+      document.body.appendChild(petal);
+
+      setTimeout(() => petal.remove(), 8000);
+    }
+    setInterval(crearPetalo, 300);
+  </script>
+
+</body>
+</html>

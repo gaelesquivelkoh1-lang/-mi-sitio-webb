@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meliodas - Perfil del Personaje</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Scrollbar azul -->
+  <style>
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b1f4d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #407BFF;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2558cc;
+    }
+  </style>
+</head>
+
+<body class="animated-bg">
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">NeoAnimeVerse</h1>
+
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="#info" class="nav-link">Información</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="info" class="hero">
+      <h2>Meliodas</h2>
+      <p><strong>“La verdadera fuerza no está en no caer… sino en levantarse siempre.”</strong></p>
+
+      <img src="img/meliodas.jpg" alt="Meliodas" class="char-img" 
+      style="max-width: 350px; margin: 20px auto; display: block;">
+
+      <h3 style="margin-top: 25px; color: #9bc9ff;">Descripción</h3>
+      <p style="font-size: 18px; max-width: 800px; margin: auto;">
+        Meliodas es el líder de los Siete Pecados Capitales y el Pecado de la Ira, 
+        conocido por su apariencia juvenil, humor despreocupado y un poder oscuro 
+        que supera el de la mayoría de los demonios.  
+        A pesar de su naturaleza demoniaca, posee un corazón noble, una voluntad 
+        increíble y un deseo inquebrantable de proteger a quienes ama, incluso si 
+        eso significa enfrentar su propio destino una y otra vez.
+      </p>
+
+      <h3 style="margin-top: 25px; color: #9bc9ff;">Habilidades destacadas</h3>
+      <ul style="max-width: 800px; margin: auto; font-size: 17px; line-height: 1.6;">
+        <li><strong>Full Counter:</strong> Refleja ataques mágicos multiplicando su poder.</li>
+        <li><strong>Poder demoniaco:</strong> Accede a una forma oscura que amplifica su fuerza.</li>
+        <li><strong>Velocidad extrema:</strong> Es capaz de moverse y atacar más rápido de lo que puede percibirse.</li>
+        <li><strong>Resistencia sobrehumana:</strong> Puede seguir peleando incluso tras heridas graves.</li>
+      </ul>
+
+      <a href="index.html" class="btn" style="margin-top: 30px;">← Volver</a>
+    </section>
+
+  </main>
+
+  <!-- Pétalos azules -->
+  <script>
+    const totalPetals = 25;
+
+    for (let i = 0; i < totalPetals; i++) {
+      const petal = document.createElement("div");
+      petal.classList.add("petal");
+
+      petal.style.left = Math.random() * 100 + "vw";
+
+      const size = Math.random() * 15 + 10;
+      petal.style.width = size + "px";
+      petal.style.height = size + "px";
+
+      petal.style.animationDuration = (Math.random() * 10 + 10) + "s";
+      petal.style.animationDelay = Math.random() * 10 + "s";
+
+      document.body.appendChild(petal);
+    }
+  </script>
+
+</body>
+</html>
